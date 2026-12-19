@@ -1,0 +1,247 @@
+{
+  "strip": [
+    {
+      "image": "images/s_chippit.webp",
+      "alt": "Chippit savings website on a laptop",
+      "shape": "portrait"
+    },
+    {
+      "image": "images/s_taxfix.webp",
+      "alt": "Taxfix website on a laptop",
+      "shape": "landscape"
+    },
+    {
+      "image": "images/s_tote.webp",
+      "alt": "Tote bag graphic",
+      "shape": "portrait"
+    },
+    {
+      "image": "images/s_card.webp",
+      "alt": "Purple payment card in hand",
+      "shape": "landscape"
+    },
+    {
+      "image": "images/s_sixpay.webp",
+      "alt": "Sixpay virtual cards website on a laptop",
+      "shape": "portrait"
+    },
+    {
+      "image": "images/s_social.webp",
+      "alt": "Social app store screens",
+      "shape": "landscape"
+    },
+    {
+      "image": "images/s_nova.webp",
+      "alt": "NOVA compliance website on a phone",
+      "shape": "portrait"
+    },
+    {
+      "image": "images/s_payop.webp",
+      "alt": "Payment websites collage",
+      "shape": "landscape"
+    },
+    {
+      "image": "images/s_class.webp",
+      "alt": "Class details app screen",
+      "shape": "portrait"
+    },
+    {
+      "image": "images/cs_dm_book.jpg",
+      "alt": "DigiMantra brochure",
+      "shape": "landscape"
+    }
+  ],
+  "selected": [
+    {
+      "title": "CTIKS, IIT Bombay",
+      "desc": "A website for India's living knowledge traditions.",
+      "tags": "Website design · UX/UI design",
+      "image": "images/ctiks/cs_ct_thumb.webp",
+      "link": "#/projects/ctiks",
+      "color": "#F3E7D4"
+    },
+    {
+      "title": "Pay Equity",
+      "desc": "A fresh brand identity and website for fairer pay.",
+      "tags": "Brand identity · Website redesign",
+      "image": "images/payequity/cs_pe_thumb.webp",
+      "link": "#/projects/payequity",
+      "color": "#04392A"
+    }
+  ],
+  "live": [
+    {
+      "name": "Campus Pilot",
+      "tags": "EdTech, SaaS dashboards",
+      "domain": "Open web app",
+      "link": "https://campus-pilot-platform-695157361080.asia-southeast1.run.app/",
+      "preview": "images/cp.jpg",
+      "logo": "images/logo-campus-pilot.svg",
+      "color": "#eef1ff"
+    },
+    {
+      "name": "DigiMantra",
+      "tags": "IT services, Branding",
+      "domain": "digimantra.com",
+      "link": "https://digimantra.com/",
+      "preview": "images/dm.jpg",
+      "logo": "",
+      "color": "linear-gradient(145deg,#1d4ed8,#0ea5a4)"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Figma",
+      "use": "UI design, components & design systems",
+      "logo": "figma",
+      "icon": ""
+    },
+    {
+      "name": "Framer",
+      "use": "Responsive websites & interactions",
+      "logo": "framer",
+      "icon": ""
+    },
+    {
+      "name": "Google AI Studio",
+      "use": "Turning ideas into working prototypes",
+      "logo": "google-aistudio",
+      "icon": ""
+    },
+    {
+      "name": "Photoshop",
+      "use": "Visuals & marketing assets",
+      "logo": "adobe-photoshop",
+      "icon": ""
+    },
+    {
+      "name": "Notion",
+      "use": "Research notes & project docs",
+      "logo": "notion-icon",
+      "icon": ""
+    },
+    {
+      "name": "ChatGPT",
+      "use": "Research, ideation & UX writing",
+      "logo": "openai-icon",
+      "icon": ""
+    },
+    {
+      "name": "Claude",
+      "use": "Thinking partner for research, writing & prototypes",
+      "logo": "claude",
+      "icon": ""
+    }
+  ],
+  "services": [
+    {
+      "tab": "Build",
+      "label": "01 • Build",
+      "heading": "Design a new product from scratch, from roles to screens",
+      "points": [
+        "Product strategy & user roles",
+        "User flows & information architecture",
+        "Dashboards & complex data UI",
+        "AI-assisted prototypes that work"
+      ],
+      "image": "images/cpd.jpg",
+      "link": "https://campus-pilot-platform-695157361080.asia-southeast1.run.app/",
+      "linkLabel": "campuspilot · live app",
+      "button": "Open the live app"
+    },
+    {
+      "tab": "Redesign",
+      "label": "02 • Redesign",
+      "heading": "Make an existing website or product clearer and easier to use",
+      "points": [
+        "UX audits & usability fixes",
+        "Search & navigation redesign",
+        "Website redesign in Figma & Framer",
+        "Responsive UI & design handoff"
+      ],
+      "image": "images/payequity/cs_pe_after.webp",
+      "link": "#/projects/payequity",
+      "linkLabel": "payequity · website",
+      "button": "See the case study"
+    },
+    {
+      "tab": "Brand",
+      "label": "03 • Brand",
+      "heading": "Give your company an identity that feels connected everywhere",
+      "points": [
+        "Visual identity & brand values",
+        "Color, typography & icon systems",
+        "Marketing assets & social creatives",
+        "Brand-led website experience"
+      ],
+      "image": "images/cs_dm_cover.jpg",
+      "link": "https://digimantra.com/",
+      "linkLabel": "digimantra · brand book",
+      "button": "Visit digimantra.com"
+    }
+  ],
+  "ways": [
+    {
+      "name": "Full-time role",
+      "intro": "Join your product team, remote or on-site",
+      "description": "I join your product team as a UX/UI designer, on-site or remote. From research and flows to high-fidelity UI and handoff, I take ownership and grow with the product.",
+      "points": [
+        "Own research, flows, UI and handoff",
+        "Work closely with PMs and developers",
+        "Grow the product and its design system"
+      ]
+    },
+    {
+      "name": "Freelance project",
+      "intro": "A clear scope: app, dashboard or website",
+      "description": "A clear scope like an app, dashboard or website, designed from first wireframe to polished prototype, with regular check-ins and a clean Figma file.",
+      "points": [
+        "Wireframes to a polished prototype",
+        "Regular check-ins and progress updates",
+        "Clean, organised Figma files"
+      ]
+    },
+    {
+      "name": "Brand & web refresh",
+      "intro": "Logo, colour, type and icon system",
+      "description": "A new or refreshed visual identity with color, type, icons and marketing assets, carried through into a website that feels connected to the brand.",
+      "points": [
+        "Brand guidelines and marketing assets",
+        "A website that carries the new identity",
+        "Launch support and handoff"
+      ]
+    }
+  ],
+  "life": [
+    {
+      "image": "images/l_chai.jpg",
+      "caption": "Chai first, pixels later",
+      "bubble": "third cup today"
+    },
+    {
+      "image": "images/l_badge.jpg",
+      "caption": "#OpenToFreshAir",
+      "bubble": "LinkedIn energy"
+    },
+    {
+      "image": "images/l_trails.jpg",
+      "caption": "Long-exposure nights",
+      "bubble": "shutter: 10s"
+    },
+    {
+      "image": "images/l_cat.jpg",
+      "caption": "Me after a client “small change”",
+      "bubble": "im sorry 😿"
+    },
+    {
+      "image": "images/l_street.jpg",
+      "caption": "City lights",
+      "bubble": "night owl"
+    },
+    {
+      "image": "images/l_building.jpg",
+      "caption": "Looking up, always",
+      "bubble": "lines & grids"
+    }
+  ]
+}
